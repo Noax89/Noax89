@@ -90,6 +90,24 @@ AI-powered backend auditing CLI/SDK. Uses AST analysis to scan routes and middle
 </td>
 <td width="50%" valign="top">
 
+**Printfin**
+<br/>
+<sub>Node.js · Socket.io · React · Redis · PostgreSQL · MongoDB · Redis-Pub/Sub · BullMQ · Docker · CI/CD · AWs </sub>
+
+A multi-tenant SaaS platform for printing businesses, streamlining production workflows, workforce management, operational accountability, and business operations through intelligent automation.
+
+</td>
+<td width="50%" valign="top">
+
+**Itsafebox**
+<br/>
+<sub>Node.js · Socket.io · React · Redis · PostgreSQL · MongoDB · Redis-Pub/Sub · BullMQ · Docker · CI/CD · AWS · MS-Threat Modeling </sub>
+
+A digital contribution and savings platform that enables individuals to organize, manage, and track collective savings, rotating contributions, and personal savings securely.
+
+</td>
+<td width="50%" valign="top">
+
 **Vidi**
 <br/>
 <sub>React · Next.js · TypeScript · TMDb API</sub>
@@ -147,9 +165,9 @@ Open to backend, full-stack, and infrastructure roles — especially fintech and
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6E8EFB?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourhandle)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/yourhandle)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6E8EFB?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/moshoodnoah)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/moshoodqudus7)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:moshoodqudus89@gmail.com)
 
 </div>
 
